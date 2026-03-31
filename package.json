@@ -1,6 +1,9 @@
 {
   "name": "knip-worktree-repro",
   "private": true,
+  "scripts": {
+    "bootstrap": "tsx scripts/bootstrap.ts"
+  },
   "devDependencies": {
     "knip": "^6.1.1",
     "typescript": "^5.8.3"

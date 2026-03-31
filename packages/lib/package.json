@@ -2,6 +2,9 @@
   "name": "@repro/lib",
   "version": "1.0.0",
   "main": "src/index.ts",
+  "bin": {
+    "repro-cli": "src/bin.ts"
+  },
   "exports": {
     ".": "./src/index.ts"
   }

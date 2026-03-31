@@ -5,6 +5,10 @@
   "exports": {
     ".": "./src/index.ts"
   },
+  "scripts": {
+    "seed": "tsx src/seed.ts",
+    "migrate": "tsx src/migrate.ts"
+  },
   "dependencies": {
     "@repro/lib": "workspace:*"
   }
