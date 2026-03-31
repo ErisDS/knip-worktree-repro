@@ -1,0 +1,8 @@
+{
+  "name": "knip-worktree-repro",
+  "private": true,
+  "devDependencies": {
+    "knip": "^6.1.1",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@repro/app",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@repro/lib": "workspace:*"
+  }
+}
